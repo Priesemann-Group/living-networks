@@ -970,4 +970,70 @@ details.collapsible-section .collapsible-content {
     grid-row: 2;
     margin-top: 0.15rem;
   }
+  .flash-talks-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Poster Flash Talks Schedule */
+.flash-talks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.flash-talk-session {
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.35rem;
+}
+
+.flash-talk-session-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.flash-talk-session-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.flash-talk-list {
+  margin: 0;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.flash-talk-list li {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.flash-talk-speaker {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.schedule-jump-link {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.schedule-jump-link:hover {
+  text-decoration: underline;
 }
